@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Redirecting...</title>
+
+<!-- Auto redirect after 3 seconds -->
+<meta http-equiv="refresh" content="3; url=https://zcu.ge/vessty">
+
+<style>
+    body {
+        font-family: Georgia, serif;
+        font-size: 22px;
+        padding: 20px;
+        color: #222;
+        line-height: 1.5;
+    }
+</style>
+
+<script>
+// JavaScript countdown + redirect
+let seconds = 3;
+
+function updateCountdown() {
+    document.getElementById("counter").textContent = seconds;
+    seconds--;
+
+    if (seconds < 0) {
+        window.location.href = "https://zcu.ge/vessty";
+    } else {
+        setTimeout(updateCountdown, 1000);
+    }
+}
+
+window.onload = updateCountdown;
+</script>
+
+</head>
+<body>
+    Redirecting you to — <b>ThermiVest  </b>
+    <a href="https://zcu.ge/vessty">https://zcu.ge/vessty</a>
+    <br><br>
+
+    Auto-redirecting in <b><span id="counter">3</span></b> seconds…
+    <br><br>
+
+    If the page does not redirect,
+    <a href="https://zcu.ge/vessty"><b>click here manually</b></a>.
+</body>
+</html>
